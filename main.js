@@ -11741,6 +11741,12 @@ const Playlist = [
 124,
 479,
 295,
+41,
+116,
+74,
+65,
+284,
+102,
 ];
 const SongOfTheDay = () => Songbook[Playlist[SongId(Vt.startDate)]];
   var Pn;
