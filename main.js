@@ -9638,7 +9638,7 @@ const Songbook = [
 { url: "https://soundcloud.com/oasisofficial/live-forever-2", answer: "Oasis - Live Forever", startAtMs: 1000 },
 { url: "https://soundcloud.com/suede-official/animal-nitrate-1", answer: "Suede - Animal Nitrate", startAtMs: 1500 },
 { url: "https://soundcloud.com/radiohead/high-and-dry", answer: "Radiohead - High and Dry" },
-{ url: "https://soundcloud.com/the-verve-official/this-is-music-2004-digital", answer: "The Verve - This Is Music", startAtMs: 1000 },
+{ url: "https://soundcloud.com/the-verve-official/this-is-music-2016-remastered", answer: "The Verve - This Is Music", startAtMs: 1000 },
 { url: "https://soundcloud.com/dubstar-official/not-so-manic-now-1", answer: "Dubstar - Not so Manic Now" },
 { url: "https://soundcloud.com/electronicofficial/getting-away-with-it-2013", answer: "Electronic - Getting Away with It" },
 { url: "https://soundcloud.com/space-the-band/me-and-you-versus-the-world-2", answer: "Space - Me and You Versus the World" },
@@ -11748,6 +11748,12 @@ const Playlist = [
 284,
 102,
 94,
+29,
+37,
+317,
+281,
+403,
+298,
 ];
 const SongOfTheDay = () => Songbook[Playlist[SongId(Vt.startDate)]];
   var Pn;
