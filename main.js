@@ -9607,6 +9607,7 @@ var app = (function() {
 "The Mock Turtles - Can You Dig It?",
 "The Smiths - There Is a Light That Never Goes Out",
 "Radiohead - Street Spirit (Fade Out)",
+"Manic Street Preachers - Last Christmas",
 ];
 const Songbook = [
 { url: "https://soundcloud.com/spacehog-official/in-the-meantime", answer: "Spacehog - In the Meantime" },
@@ -10121,6 +10122,7 @@ const Songbook = [
 { url: "https://soundcloud.com/the-mock-turtles-official/can-you-dig-it", answer: "The Mock Turtles - Can You Dig It?", title: "Britpopple Made in MCR", shareTags: "@Britpopple #MadeInMCR #Heardle" },
 { url: "https://soundcloud.com/thesmiths/there-is-a-light-that-never-goes-out", answer: "The Smiths - There Is a Light That Never Goes Out", startAtMs: 600, title: "Britpopple Made in MCR", shareTags: "@Britpopple #MadeInMCR #Heardle" },
 { url: "https://soundcloud.com/radiohead/street-spirit-fade-out", answer: "Radiohead - Street Spirit (Fade Out)" },
+{ url: "https://soundcloud.com/manicstreetpreachers/last-christmas-tfi-friday", answer: "Manic Street Preachers - Last Christmas", startAtMs: 900 },
 ];
   const Cn = ue(Songlist),
     On = {
@@ -11756,6 +11758,11 @@ const Playlist = [
 298,
 104,
 119,
+147,
+70,
+512,
+64,
+370,
 ];
 const SongOfTheDay = () => Songbook[Playlist[SongId(Vt.startDate)]];
   var Pn;
